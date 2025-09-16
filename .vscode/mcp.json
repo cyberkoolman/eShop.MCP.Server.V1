@@ -1,0 +1,10 @@
+{
+    "servers": {
+        "eshop": {
+            "command": "C:\\Projects\\MCP\\eShop.MCP.Server\\bin\\publish\\eShop.MCP.Server.exe",
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        }
+    }    
+}
